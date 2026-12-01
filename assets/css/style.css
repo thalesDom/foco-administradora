@@ -5,8 +5,8 @@
   --orange-1:#e0791a;--orange-2:#f0932b;--orange-3:#f5a94a;
   /* tokens semânticos */
   --ink:#0d3b6e;--ink-d:#0a2f58;
-  --paper:#ffffff;--paper-2:#f4f9fe;--paper-3:#e7f2fd;
-  --foco:#f0932b;--foco-d:#e0791a;--foco-dd:#12579e;--peach:#fdebd3;--sun:#f5a94a;
+  --paper:#ffffff;--paper-2:#f8fbff;--paper-3:#e7f2fd;
+  --foco:#f0932b;--foco-d:#e0791a;--foco-dd:#12579e;--peach:#e7f2fd;--sun:#f5a94a;
   --focus:#1670c9;
   --muted:rgba(13,59,110,.74);--line:rgba(13,59,110,.12);--line-2:rgba(13,59,110,.24);
   --ease:cubic-bezier(.22,1,.36,1);
@@ -410,3 +410,21 @@ footer a.lock-link svg{color:var(--orange-1)}footer a.lock-link:hover{border-col
 .ctrl .arrow:hover,.btn-line:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
 .glass{background:rgba(255,255,255,.78)}
 ::selection{background:var(--orange-3);color:var(--navy)}
+
+/* ============ v7 — SEM CREME: fundos brancos / azul bem claro ============ */
+.hero{background:#fff}
+.hero .gridl{opacity:.55}
+.disc{background:radial-gradient(circle at 34% 26%,#f9c27a,#f5a94a 56%,#f0932b)}
+@media(max-width:900px){.hero .slide .subject::before{background:radial-gradient(circle at 34% 26%,#f9c27a,#f5a94a 58%,#f0932b)}}
+.page-hero{background:linear-gradient(180deg,#ffffff,#ffffff)}
+.page-hero::after{border-color:rgba(18,87,158,.14);box-shadow:0 0 0 70px rgba(231,242,253,.55)}
+#preload{background:#fff}
+#preload .curtain{background:#fff}
+.pl-glow{background:radial-gradient(circle,rgba(35,132,224,.13),transparent 62%)}
+.qa::before{background:radial-gradient(closest-side,rgba(35,132,224,.2),transparent)}
+.cta{background:#fff}
+.cta::before,.cta::after{border-color:rgba(18,87,158,.16)}
+.qa.hot,.sc.hot{background:#e7f2fd}
+.sc.hot p,.qa.hot p{color:rgba(13,59,110,.8)}
+body.is-inner{background:#fff}
+.glass{background:rgba(255,255,255,.95)}

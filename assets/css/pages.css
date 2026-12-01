@@ -135,3 +135,8 @@ body.is-inner #hdr .bar{background:rgba(255,255,255,.86)}
 .step h3{color:var(--navy)}.checks svg{color:var(--orange-1)}
 .err404{-webkit-text-stroke:1.5px rgba(22,112,201,.45)}
 .ac button:hover,.ac button.hl{background:var(--paper-3)}
+
+/* v7 — sem creme */
+.info{background:#fff;border:1px solid rgba(224,121,26,.4)}
+.page-hero{background:#fff}
+.page-hero::after{border-color:rgba(18,87,158,.14);box-shadow:0 0 0 70px rgba(231,242,253,.6)}
