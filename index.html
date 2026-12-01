@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-demo="1">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foco Administradora de Benefícios | Planos de Saúde</title>
+  <meta name="description" content="A Foco Administradora oferece convênios e planos de saúde ideais para garantir a proteção de sua empresa e família." />
+  <meta name="keywords" content="plano de saúde, convênio médico, Foco Administradora, saúde empresarial, saúde familiar, plano odontológico, cotação de plano de saúde" />
+  <meta name="author" content="Foco Administradora" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#FDFBF7" />
+  <meta property="og:title" content="Foco Administradora de Benefícios | Planos de Saúde" />
+  <meta property="og:description" content="A Foco Administradora oferece convênios e planos de saúde ideais para garantir a proteção de sua empresa e família." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://thalesdom.github.io/foco-administradora/assets/img/robo-foco.webp" />
+  <meta property="og:locale" content="pt_BR" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Foco Administradora de Benefícios","url":"https://administradorafoco.com.br","description":"A Foco Administradora oferece convênios e planos de saúde ideais para garantir a proteção de sua empresa e família.","areaServed":"BR"}</script>
+  <link rel="icon" type="image/png" href="/foco-administradora/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/foco-administradora/assets/img/hero-familia.webp" />  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#2B221B',foco:{DEFAULT:'#F26A12',d:'#BB5B0E',dd:'#8F4309'},paper:{DEFAULT:'#FDFBF7',2:'#F8F2E9',3:'#F0E7DA'},peach:'#FFE3CA'}}}}</script>
+  <link rel="stylesheet" href="/foco-administradora/assets/css/style.css?v=11" />
+  <link rel="stylesheet" href="/foco-administradora/assets/css/pages.css?v=11.1" />
+  </head>
+<body class="is-home">
+<a href="#main" class="skip">Pular para o conteúdo</a>
+<div id="progress" aria-hidden="true"></div>
+<div class="cur" aria-hidden="true"></div><div class="cur-dot" aria-hidden="true"></div>
+<!-- PRELOADER -->
+<div id="preload" role="status" aria-label="Carregando">
+  <div class="curtain top"></div><div class="curtain bot"></div>
+  <div class="pl-glow" aria-hidden="true"></div>
+  <div class="pl-stage">
+    <div class="pl-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <img class="pl-logo" src="/foco-administradora/assets/img/logo-dark.png" alt="Foco Administradora" />
+    <p class="pl-tag serif" aria-hidden="true">Saúde não é <em>luxo</em>, é direito seu</p>
+    <div class="pl-bar" aria-hidden="true"><span>FOCANDO</span><span class="track"><b id="plBar"></b></span><span class="pl-num" id="plNum">0</span></div>
+  </div>
+</div>
+<!-- HEADER -->
+<header id="hdr">
+  <div class="bar">
+    <a href="/foco-administradora/" aria-label="Foco Administradora — início" class="flex-none"><img src="/foco-administradora/assets/img/logo-dark.png" alt="Foco Administradora" width="700" height="485" style="height:42px;width:auto" /></a>
+    <nav class="nav hidden lg:flex items-center" aria-label="Principal">
+      <a class="lnk" href="/foco-administradora/quem-somos/">Quem somos</a><a class="lnk" href="/foco-administradora/fale-conosco/">Fale conosco</a>
+      <a class="lnk" href="/foco-administradora/seja-um-corretor/">Seja um corretor</a><a class="lnk" href="/foco-administradora/ouvidoria/">Ouvidoria</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="/foco-administradora/faca-uma-cotacao/" class="btn btn-primary hidden sm:inline-flex !min-h-[44px] !px-5 !text-[.86rem]" data-magnet>Faça uma cotação</a>
+      <a href="https://www.digitalsaude.com.br/portal/administradorafoco" target="_blank" rel="noopener" class="btn btn-line hidden md:inline-flex !min-h-[44px] !px-5 !text-[.86rem]"><i data-lucide="user-round" class="w-4 h-4"></i>Portal do Cliente</a>
+      <button id="burger" class="lg:hidden w-11 h-11 rounded-full grid place-items-center border border-[color:var(--line-2)]" aria-label="Abrir menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+<div id="drawer" aria-hidden="true">
+  <button id="closeDrawer" class="absolute top-6 right-6 w-11 h-11 rounded-full grid place-items-center border border-[color:var(--line-2)]" aria-label="Fechar menu"><i data-lucide="x"></i></button>
+  <a class="m" href="/foco-administradora/quem-somos/">Quem somos</a><a class="m" href="/foco-administradora/fale-conosco/">Fale conosco</a>
+  <a class="m" href="/foco-administradora/seja-um-corretor/">Seja um corretor</a><a class="m" href="/foco-administradora/ouvidoria/">Ouvidoria</a>
+  <div class="mt-auto flex flex-col gap-3">
+    <a href="/foco-administradora/faca-uma-cotacao/" class="btn btn-primary btn-lg">Faça uma cotação</a>
+    <a href="https://www.digitalsaude.com.br/portal/administradorafoco" target="_blank" rel="noopener" class="btn btn-line btn-lg">Portal do Cliente</a>
+  </div>
+</div>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="hero" aria-roledescription="carrossel" aria-label="Destaques">
+  <div class="gridl"></div>
+
+  <div class="slide" data-slide>
+    <div class="disc"></div><div class="orbit r1"></div><div class="orbit r2"></div>
+    <h1 class="mega serif"><span class="ln"><span>Saúde não é</span></span><span class="ln"><span><em class="i">luxo,</em> é direito seu</span></span></h1>
+    <div class="subject"><img src="/foco-administradora/assets/img/hero-familia.webp" width="1400" height="1046" alt="Família brasileira reunida, sorrindo" fetchpriority="high" /></div>
+    <div class="pill-tag glass" style="left:9%;top:52%"><span class="ic"><i data-lucide="video" class="w-4 h-4"></i></span>Telemedicina 24h</div>
+    <div class="pill-tag glass" style="right:8%;top:46%;animation-delay:-3s"><span class="ic"><i data-lucide="shield-check" class="w-4 h-4"></i></span>ANS Nº 421847</div>
+    <div class="foot"><div class="wrap">
+      <div class="l"><p class="sub text-[.98rem]">Encontramos o plano ideal para você, sua esposa e seus filhos, com a cobertura que a sua família precisa.</p>
+        <div class="mt-5 flex flex-wrap gap-3"><a href="#planos" class="btn btn-primary" data-magnet>Ver planos <i data-lucide="arrow-down-right" class="w-4 h-4"></i></a><a href="/foco-administradora/faca-uma-cotacao/" class="btn btn-line">Faça uma cotação</a></div></div>
+      <div class="r glass px-6 py-5 text-right"><p class="serif text-[2.6rem] leading-none text-foco-d">+10 mil</p><p class="text-[.82rem] text-[color:var(--muted)] mt-1">famílias já confiam na Foco</p></div>
+    </div></div>
+  </div>
+
+  <div class="slide" data-slide>
+    <div class="disc"></div><div class="orbit r1"></div><div class="orbit r2"></div>
+    <h2 class="mega serif"><span class="ln"><span>Simples, rápido</span></span><span class="ln"><span>e <em class="i">sem burocracia</em></span></span></h2>
+    <div class="subject sm"><img src="/foco-administradora/assets/img/hero-digital.webp" width="1400" height="781" alt="Casal de idosos abraçados, sorrindo" /></div>
+    <div class="pill-tag glass" style="left:9%;top:52%"><span class="ic"><i data-lucide="receipt" class="w-4 h-4"></i></span>Boleto em 1 clique</div>
+    <div class="pill-tag glass" style="right:8%;top:46%;animation-delay:-3s"><span class="ic"><i data-lucide="smartphone" class="w-4 h-4"></i></span>Carteirinha digital</div>
+    <div class="foot"><div class="wrap">
+      <div class="l"><p class="sub text-[.98rem]">Tudo na palma da sua mão: carteirinha digital, consultas online e segunda via do boleto em segundos.</p>
+        <div class="mt-5 flex flex-wrap gap-3"><a href="#digital" class="btn btn-primary" data-magnet>Como funciona <i data-lucide="arrow-down-right" class="w-4 h-4"></i></a><a href="https://www.digitalsaude.com.br/portal/administradorafoco" target="_blank" rel="noopener" class="btn btn-line">Portal do Cliente</a></div></div>
+      <div class="r glass px-6 py-5 text-right"><p class="serif text-[2.6rem] leading-none text-foco-d">100%</p><p class="text-[.82rem] text-[color:var(--muted)] mt-1">resolvido pelo celular</p></div>
+    </div></div>
+  </div>
+
+  <div class="ctrl">
+    <button id="prev" class="arrow" aria-label="Slide anterior"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+    <div class="dots" id="dots" role="tablist" aria-label="Escolher slide"></div>
+    <button id="next" class="arrow" aria-label="Próximo slide"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">ROLE</div>
+</section>
+
+<!-- FAIXA -->
+<div class="strip" aria-label="Mais de 10 mil famílias já confiam na Foco Administradora">
+  <div class="track" aria-hidden="true" id="strip">
+    <span><i data-lucide="heart-pulse" class="w-4 h-4"></i>Mais de 10 mil famílias já confiam na Foco Administradora. Não deixe sua família desprotegida.</span>
+    <span><i data-lucide="shield-check" class="w-4 h-4"></i>ANS Nº 421847</span>
+    <span><i data-lucide="stethoscope" class="w-4 h-4"></i>Consultas, exames e telemedicina 24h</span>
+  </div>
+</div>
+
+<!-- ACESSO RÁPIDO -->
+<section class="py-24 lg:py-32" id="acesso">
+  <div class="wrap">
+    <div class="mb-14 rv"><p class="eyebrow">Acesso rápido</p>
+      <h2 class="serif d-lg mt-5">O que você precisa, <em class="i">a um toque.</em></h2></div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <a href="https://www.digitalsaude.com.br/portal/administradorafoco" target="_blank" rel="noopener" class="qa hot rv" style="--d:.05s">
+        <div class="flex justify-between items-start"><span class="n">01</span><i data-lucide="user-round-check" class="w-8 h-8 text-foco-d"></i></div>
+        <div class="flex items-end justify-between gap-4 mt-12"><div><h3 class="serif d-md">Portal do Cliente</h3><p class="mt-2 sub text-[.95rem]">Emita a 2ª via do boleto e outros serviços online</p></div><span class="arr"><i data-lucide="arrow-right"></i></span></div></a>
+      <a href="/foco-administradora/fale-conosco/" class="qa rv" style="--d:.15s">
+        <div class="flex justify-between items-start"><span class="n">02</span><i data-lucide="messages-square" class="w-8 h-8 text-foco-d"></i></div>
+        <div class="flex items-end justify-between gap-4 mt-12"><div><h3 class="serif d-md">Fale Conosco</h3><p class="mt-2 sub text-[.95rem]">Tire dúvidas com nossa equipe agora</p></div><span class="arr"><i data-lucide="arrow-right"></i></span></div></a>
+      <a href="/foco-administradora/ouvidoria/" class="qa rv" style="--d:.25s">
+        <div class="flex justify-between items-start"><span class="n">03</span><i data-lucide="scale" class="w-8 h-8 text-foco-d"></i></div>
+        <div class="flex items-end justify-between gap-4 mt-12"><div><h3 class="serif d-md">Ouvidoria</h3><p class="mt-2 sub text-[.95rem]">Canal de segunda instância</p></div><span class="arr"><i data-lucide="arrow-right"></i></span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- COBERTURA -->
+<section id="planos" class="py-24 lg:py-32 bg-paper-2">
+  <div class="wrap grid lg:grid-cols-[.9fr_1.1fr] gap-14 lg:gap-24 items-start">
+    <div class="lg:sticky lg:top-32">
+      <p class="eyebrow rv">Nossos planos</p>
+      <h2 class="serif d-lg mt-5 rv" style="--d:.1s">Um plano que cabe no bolso e <em class="i">cumpre o que promete.</em></h2>
+      <p class="sub mt-6 max-w-md rv" style="--d:.2s">Sem surpresa, sem negativa na hora da emergência. O que está no contrato, está garantido.</p>
+      <a href="/foco-administradora/faca-uma-cotacao/" class="btn btn-primary btn-lg mt-9 rv" data-magnet style="--d:.3s"><i data-lucide="file-pen-line" class="w-5 h-5"></i>FAÇA UMA COTAÇÃO</a>
+    </div>
+    <div>
+      <div class="row-cov rv"><span class="k">01</span><span class="t serif flex-1">Consultas médicas</span><i data-lucide="arrow-right"></i></div>
+      <div class="row-cov rv" style="--d:.08s"><span class="k">02</span><span class="t serif flex-1">Exames laboratoriais</span><i data-lucide="arrow-right"></i></div>
+      <div class="row-cov rv" style="--d:.16s"><span class="k">03</span><span class="t serif flex-1">Urgência e emergência</span><i data-lucide="arrow-right"></i></div>
+      <div class="row-cov rv" style="--d:.24s"><span class="k">04</span><span class="t serif flex-1">Telemedicina 24h</span><i data-lucide="arrow-right"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- A GENTE ENTENDE -->
+<section class="py-24 lg:py-32" id="entendemos">
+  <div class="wrap">
+    <div class="max-w-3xl mb-16">
+      <p class="eyebrow rv">A gente entende</p>
+      <h2 class="serif d-lg mt-5 rv" style="--d:.1s">A gente entende <em class="i">a sua situação</em></h2>
+      <p class="sub mt-5 text-[1.08rem] rv" style="--d:.2s">Vivemos isso junto com você. Por isso criamos planos que cabem no bolso e não somem na hora do sufoco.</p>
+    </div>
+    <div class="stack">
+      <article class="sc" style="--i:0"><span class="big serif">01</span><div><span class="ico"><i data-lucide="life-buoy"></i></span><h3 class="serif">Ficou sem plano e sem saída?</h3><p>A gente entende. Ficou desempregado, saiu da empresa e perdeu o convênio? A Foco Administradora tem planos individuais acessíveis para você não ficar desamparado.</p></div></article>
+      <article class="sc" style="--i:1"><span class="big serif">02</span><div><span class="ico"><i data-lucide="timer"></i></span><h3 class="serif">Cansado de fila no SUS?</h3><p>Com a Foco Administradora você marca consulta rapidinho, evita esperar meses por um exame e tem atendimento quando realmente precisa.</p></div></article>
+      <article class="sc" style="--i:2"><span class="big serif">03</span><div><span class="ico"><i data-lucide="shield-check"></i></span><h3 class="serif">Plano que não some na hora do sufoco?</h3><p>Sem surpresa, sem negativa na hora da emergência. O que está no contrato, está garantido. A Foco cumpre o que promete.</p></div></article>
+      <article class="sc hot" style="--i:3"><span class="big serif">04</span><div><span class="ico"><i data-lucide="baby"></i></span><h3 class="serif">Filho adoeceu e você sem cobertura?</h3><p>Pediatria, pronto-socorro, exames — tudo coberto. Porque quando o filho fica doente, não dá pra escolher entre médico e aluguel.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 100% DIGITAL -->
+<section id="digital" class="py-24 lg:py-32 bg-paper-2 overflow-hidden">
+  <div class="wrap grid lg:grid-cols-[1fr_.8fr_1fr] gap-12 items-center">
+    <div>
+      <p class="eyebrow rv">100% digital</p>
+      <h2 class="serif d-lg mt-5 rv" style="--d:.1s">Tudo resolvido pelo celular, <em class="i">sem precisar sair de casa</em></h2>
+      <p class="sub mt-6 text-[1.06rem] rv" style="--d:.2s">Chega de perder dia de trabalho na fila ou ligar pra central às 8h da manhã. Com a Foco, você resolve tudo rápido, na palma da mão, a qualquer hora.</p>
+    </div>
+    <div class="rv relative py-6" aria-hidden="true">
+      <div class="phone" data-tilt><div class="notch"></div>
+        <div class="scr">
+          <p class="text-[.6rem] font-extrabold tracking-[.18em] text-foco-dd">CARTEIRINHA DIGITAL</p>
+          <div class="card-id mt-3"><p class="text-[.58rem] tracking-[.18em] opacity-85">FOCO ADMINISTRADORA · ANS 421847</p><p class="serif text-[1.3rem] mt-6 leading-tight">[NOME DO BENEFICIÁRIO]</p><p class="text-[.7rem] mt-1 opacity-85 tracking-wider">Nº [CARTEIRA]</p></div>
+          <div class="grid grid-cols-2 gap-2 mt-3">
+            <div class="rounded-2xl bg-white p-3 shadow-sm"><i data-lucide="receipt" class="w-5 h-5 text-foco-d"></i><p class="text-[.68rem] font-bold mt-2">2ª via do boleto</p></div>
+            <div class="rounded-2xl bg-white p-3 shadow-sm"><i data-lucide="video" class="w-5 h-5 text-foco-d"></i><p class="text-[.68rem] font-bold mt-2">Consulta online</p></div>
+          </div>
+          <div class="rounded-2xl bg-white p-3 mt-2 shadow-sm flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-peach grid place-items-center"><i data-lucide="stethoscope" class="w-4 h-4 text-foco-d"></i></span><div><p class="text-[.7rem] font-bold">Telemedicina 24h</p><p class="text-[.6rem] text-[color:var(--muted)]">Atendimento agora</p></div></div>
+          <div class="rounded-2xl bg-white p-3 mt-2 shadow-sm flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-peach grid place-items-center"><i data-lucide="calendar-check" class="w-4 h-4 text-foco-d"></i></span><div><p class="text-[.7rem] font-bold">Histórico de consultas</p><p class="text-[.6rem] text-[color:var(--muted)]">Tudo em um só lugar</p></div></div>
+        </div>
+      </div>
+      <div class="pill-tag glass" style="left:-6%;top:70%"><span class="ic"><i data-lucide="check" class="w-4 h-4"></i></span>Boleto emitido</div>
+    </div>
+    <div class="grid gap-3">
+      <div class="feat rv" style="--d:.05s"><span class="ic"><i data-lucide="smartphone"></i></span><div><h3 class="font-bold">App no celular</h3><p class="sub text-[.9rem] mt-1">Carteirinha digital, histórico de consultas e muito mais</p></div></div>
+      <div class="feat rv" style="--d:.12s"><span class="ic"><i data-lucide="credit-card"></i></span><div><h3 class="font-bold">Boleto em 1 clique</h3><p class="sub text-[.9rem] mt-1">Segunda via na hora, sem ligar para ninguém</p></div></div>
+      <div class="feat rv" style="--d:.19s"><span class="ic"><i data-lucide="video"></i></span><div><h3 class="font-bold">Consulta online</h3><p class="sub text-[.9rem] mt-1">Médico no celular, sem esperar e sem sair de casa</p></div></div>
+      <div class="feat rv" style="--d:.26s"><span class="ic"><i data-lucide="file-check-2"></i></span><div><h3 class="font-bold">Sem papel</h3><p class="sub text-[.9rem] mt-1">Documentos digitais sempre à mão, no seu celular</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUEM SOMOS + NÚMEROS -->
+<section id="quem-somos" class="py-24 lg:py-32">
+  <div class="wrap">
+    <div class="grid lg:grid-cols-[1.2fr_1fr] gap-12 lg:gap-24 items-end mb-20">
+      <div><p class="eyebrow rv">Quem somos</p>
+        <h2 class="serif d-lg mt-5 rv" style="--d:.1s">Nascemos pra resolver a saúde de quem <em class="i">trabalha duro</em> e não pode ficar sem proteção.</h2></div>
+      <div class="rv" style="--d:.2s"><p class="sub text-[1.05rem]">A Foco Administradora foi criada por quem entende o brasileiro de verdade. Sabemos o quanto é difícil equilibrar contas e ainda garantir um plano de saúde de qualidade. Por isso oferecemos soluções simples, honestas e que cabem no orçamento de verdade.</p>
+        <a href="/foco-administradora/quem-somos/" class="btn btn-ink mt-8" data-magnet>Quero saber mais <i data-lucide="chevron-right" class="w-4 h-4"></i></a></div>
+    </div>
+    <div class="nums">
+      <div class="num rv"><div class="v serif"><span data-count="7" data-prefix="+">+7</span></div><p>Anos cuidando de famílias</p></div>
+      <div class="num rv" style="--d:.1s"><div class="v serif"><span data-count="25000" data-prefix="+">+25.000</span></div><p>Vidas protegidas</p></div>
+      <div class="num rv" style="--d:.2s"><div class="v serif"><span data-count="50" data-prefix="+">+50</span></div><p>Empresas parceiras</p></div>
+      <div class="num rv" style="--d:.3s"><div class="v serif"><span data-count="99" data-suffix="%">99%</span></div><p>Clientes satisfeitos</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta py-28 lg:py-40">
+  <div class="wrap text-center relative">
+    <h2 class="serif mega lines rv" style="font-size:clamp(2.8rem,8vw,7.6rem)"><span class="ln"><span>Não espere adoecer</span></span><span class="ln"><span style="--d:.1s"><em class="i">para pensar em saúde.</em></span></span></h2>
+    <p class="sub text-[1.12rem] max-w-xl mx-auto mt-8 rv" style="--d:.2s">Fale agora com um consultor e descubra qual plano é o certo para você e sua família. É rápido, sem compromisso e sem enrolação.</p>
+    <a href="https://wa.me/552123427087?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20consultor." target="_blank" rel="noopener" class="btn btn-primary btn-lg mt-10 rv" data-magnet style="--d:.3s"><i data-lucide="message-circle" class="w-5 h-5"></i>Chamar no WhatsApp: (21) 2342-7087</a>
+    <p class="mt-4 text-[.82rem] text-[color:var(--muted)]">* Este número é somente WhatsApp e não recebe ligações.</p>
+  </div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="pt-20 pb-6">
+  <div class="wrap">
+    <div class="grid md:grid-cols-2 lg:grid-cols-[1.3fr_.8fr_.8fr_1.3fr] gap-12">
+      <div>
+        <img src="/foco-administradora/assets/img/robo-foco.webp" width="700" height="700" alt="Mascote robô da Foco Administradora segurando a placa com a logo" class="w-40 -ml-3" loading="lazy" />
+        <p class="mt-2 inline-block border border-ink px-3 py-1 text-[.76rem] font-extrabold tracking-wider">ANS Nº 421847</p>
+        <h3 class="mt-6 text-[.74rem] font-extrabold tracking-[.2em] text-foco-dd">FOCO ADMINISTRADORA</h3>
+        <p class="mt-3 text-[.92rem] leading-relaxed sub">Com anos de experiência no mercado, trabalhamos para oferecer as melhores soluções em planos de saúde, atendendo às necessidades de indivíduos, famílias e empresas de todos os tamanhos.</p>
+      </div>
+      <div>
+        <h3 class="text-[.74rem] font-extrabold tracking-[.2em] text-foco-dd">COMPLIANCE</h3>
+        <ul class="mt-4 text-[.95rem]"><li><a class="fl" href="/foco-administradora/quem-somos/">Quem Somos</a></li><li><a class="fl" href="/foco-administradora/politica-de-privacidade/">Política de Privacidade</a></li><li><a class="fl" href="/foco-administradora/fale-conosco/">Fale Conosco</a></li><li><a class="fl" href="/foco-administradora/ouvidoria/">Ouvidoria</a></li></ul>
+        <h3 class="text-[.74rem] font-extrabold tracking-[.2em] text-foco-dd mt-8">MAPA DO SITE</h3>
+        <ul class="mt-4 text-[.95rem]"><li><a class="fl" href="/foco-administradora/">Início</a></li><li><a class="fl" href="/foco-administradora/faca-uma-cotacao/">Faça uma cotação</a></li><li><a class="fl" href="/foco-administradora/seja-um-corretor/">Seja um Corretor</a></li><li><a class="fl" target="_blank" rel="noopener" href="https://www.digitalsaude.com.br/portal/administradorafoco">Portal do Cliente</a></li></ul>
+      </div>
+      <div>
+        <h3 class="text-[.74rem] font-extrabold tracking-[.2em] text-foco-dd">REDES SOCIAIS</h3>
+        <div class="flex gap-3 mt-4">
+          <a class="social" href="https://www.instagram.com/foco.administradora/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a class="social" href="https://www.facebook.com/foco.administradora/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21z"/></svg></a>
+        </div>
+        
+      </div>
+      <div class="space-y-7">
+        <div><h3 class="text-[.74rem] font-extrabold tracking-[.2em] text-foco-dd">COTAÇÃO</h3>
+          <a href="https://wa.me/552123427087?text=Ol%C3%A1%2C%20vim%20pelo%20site%20de%20voc%C3%AAs!%20Gostaria%20de%20uma%20cota%C3%A7%C3%A3o." target="_blank" rel="noopener" class="text-[1.5rem] font-bold tracking-tight tabular-nums mt-2 inline-flex items-center gap-2 hover:text-foco-d transition"><i data-lucide="message-circle" class="w-6 h-6 text-foco"></i>+55 21 2342-7087</a>
+          <p class="text-[.85rem] sub"><b class="text-ink">Horário de funcionamento:</b> Segunda a sexta, das 08h às 18h<br/><span class="opacity-70">(Exceto fins de semana e feriados)</span></p></div>
+        <div><h3 class="text-[.74rem] font-extrabold tracking-[.2em] text-foco-dd">CENTRAL DE ATENDIMENTO</h3>
+          <a href="https://wa.me/552131954969?text=Ol%C3%A1%2C%20vim%20pelo%20site%20de%20voc%C3%AAs!%20Gostaria%20de%20algumas%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" class="text-[1.5rem] font-bold tracking-tight tabular-nums mt-2 inline-flex items-center gap-2 hover:text-foco-d transition"><i data-lucide="message-circle" class="w-6 h-6 text-foco"></i>+55 21 3195-4969</a>
+          <p class="text-[.85rem] sub"><b class="text-ink">Horário de funcionamento:</b> Segunda a sexta, das 08h às 18h<br/><span class="opacity-70">(Exceto fins de semana e feriados)</span></p></div>
+        <div><h3 class="text-[.74rem] font-extrabold tracking-[.2em] text-foco-dd">ENDEREÇO</h3>
+          <a class="fl text-[.9rem] mt-2 leading-relaxed" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Avenida+Flamboyants+da+Pen%C3%ADnsula,+100,+Barra+da+Tijuca,+Rio+de+Janeiro">Avenida Flamboyants da Península, 100, bloco 3, sala 1207 - Barra da Tijuca, Rio de Janeiro - RJ<br/>CEP: 22776-070</a></div>
+      </div>
+    </div>
+    <div class="wm serif" aria-hidden="true">Foco</div>
+    <div class="pt-6 border-t border-[color:var(--line-2)] text-center text-[.8rem] sub">© <span id="yr">2026</span> Foco Administradora. Todos os direitos reservados. CNPJ: 33.105.631/0001-24</div>
+  </div>
+</footer>
+
+<a id="wa" href="https://wa.me/552123427087?text=Ol%C3%A1%2C%20vim%20pelo%20site%20de%20voc%C3%AAs!%20Gostaria%20de%20realizar%20uma%20cota%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp"><i data-lucide="message-circle" class="w-7 h-7"></i></a>
+<button id="top" aria-label="Voltar para o topo"><i data-lucide="arrow-up" class="w-5 h-5"></i></button>
+<div id="cookie" role="dialog" aria-label="Preferências de cookies">
+  <p class="text-[.86rem]">Utilizamos cookies para melhorar sua experiência. Ao continuar navegando, você concorda com nossa <a href="/foco-administradora/politica-de-privacidade/" class="underline decoration-foco underline-offset-4">Política de Privacidade</a>.</p>
+  <div><button class="btn btn-line" data-cookie="no">Rejeitar</button><button class="btn btn-primary" data-cookie="yes">Aceitar tudo</button></div>
+</div>
+<div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="/foco-administradora/assets/js/main.js?v=11"></script>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer onload="new window.VLibras.Widget('https://vlibras.gov.br/app')"></script>
+</body>
+</html>
