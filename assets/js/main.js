@@ -176,3 +176,25 @@
     localStorage.setItem('foco_cookie', b.dataset.cookie); ck.classList.remove('show');
   }));
 })();
+
+/* ===== Modo escuro ===== */
+(function () {
+  const root = document.documentElement, btn = document.getElementById('theme');
+  if (!btn) return;
+  const logos = () => document.querySelectorAll('img[src$="logo-dark.png"],img[src$="logo-night.png"]');
+  function apply(dark) {
+    if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+    logos().forEach(i => { i.src = dark ? '/assets/img/logo-night.png' : '/assets/img/logo-dark.png'; });
+    btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    btn.setAttribute('aria-label', dark ? 'Ativar modo claro' : 'Ativar modo escuro');
+    btn.title = dark ? 'Modo claro' : 'Modo escuro';
+    const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = dark ? '#08182b' : '#ffffff';
+  }
+  apply(root.getAttribute('data-theme') === 'dark');
+  btn.addEventListener('click', () => {
+    const dark = root.getAttribute('data-theme') !== 'dark';
+    root.classList.add('theme-fade'); apply(dark);
+    try { localStorage.setItem('foco_theme', dark ? 'dark' : 'light'); } catch (e) {}
+    setTimeout(() => root.classList.remove('theme-fade'), 600);
+  });
+})();

@@ -428,3 +428,64 @@ footer a.lock-link svg{color:var(--orange-1)}footer a.lock-link:hover{border-col
 .sc.hot p,.qa.hot p{color:rgba(13,59,110,.8)}
 body.is-inner{background:#fff}
 .glass{background:rgba(255,255,255,.95)}
+
+/* ===== v8 — Botão e tema escuro ===== */
+#theme{position:fixed;left:20px;bottom:20px;z-index:90;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--navy);border:1px solid var(--line-2);box-shadow:0 14px 30px -12px rgba(13,59,110,.45);cursor:pointer;transition:transform .35s var(--ease),background .4s,color .4s,box-shadow .4s}
+#theme:hover{transform:translateY(-3px) scale(1.05)}
+#theme svg{width:22px;height:22px;grid-area:1/1;transition:transform .6s var(--ease),opacity .3s}
+#theme .i-sun{opacity:0;transform:rotate(-90deg) scale(.4)}
+html[data-theme=dark] #theme .i-moon{opacity:0;transform:rotate(90deg) scale(.4)}
+html[data-theme=dark] #theme .i-sun{opacity:1;transform:none}
+@media(max-width:560px){#theme{left:14px;bottom:14px;width:46px;height:46px}}
+html.theme-fade,html.theme-fade *{transition:background-color .45s ease,color .45s ease,border-color .45s ease!important}
+
+html[data-theme=dark]{color-scheme:dark;
+  --navy:#eaf2fc;--ink:#eaf2fc;--ink-d:#cfe0f5;
+  --paper:#08182b;--paper-2:#0b2039;--paper-3:#0e2846;--peach:#12304f;--blue-soft:#12304f;
+  --foco-dd:#8cc4f7;--focus:#5aa9ee;
+  --muted:rgba(234,242,252,.74);--line:rgba(234,242,252,.12);--line-2:rgba(234,242,252,.26)}
+html[data-theme=dark] body,html[data-theme=dark] body.is-inner{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .skip,html[data-theme=dark] #top{background:#12304f;color:var(--ink)}
+html[data-theme=dark] #theme{background:#12304f;color:var(--orange-3);border-color:rgba(245,169,74,.45);box-shadow:0 14px 30px -10px rgba(0,0,0,.7),0 0 0 4px rgba(245,169,74,.08)}
+html[data-theme=dark] .hero{background:radial-gradient(900px 520px at 50% 100%,rgba(240,147,43,.14),transparent 70%),linear-gradient(180deg,#08182b 0%,#0b2039 100%)}
+html[data-theme=dark] .page-hero{background:radial-gradient(700px 360px at 85% 0%,rgba(240,147,43,.14),transparent 70%),#08182b}
+html[data-theme=dark] .cta,html[data-theme=dark] .strip,html[data-theme=dark] footer{background:var(--paper-2)}
+html[data-theme=dark] #preload,html[data-theme=dark] #preload .curtain{background:#08182b}
+html[data-theme=dark] #preload{background:radial-gradient(900px 520px at 50% 50%,#0e2846,#08182b 75%)}
+html[data-theme=dark] #hdr .bar,html[data-theme=dark] body.is-inner #hdr .bar{background:rgba(11,32,57,.72)}
+html[data-theme=dark] #hdr.scrolled .bar{background:rgba(11,32,57,.94);box-shadow:0 16px 40px -20px rgba(0,0,0,.7)}
+html[data-theme=dark] .glass{background:rgba(14,40,70,.82);border-color:rgba(234,242,252,.14);box-shadow:0 24px 50px -28px rgba(0,0,0,.7)}
+html[data-theme=dark] .qa,html[data-theme=dark] .sc,html[data-theme=dark] .feat,html[data-theme=dark] .card-form,html[data-theme=dark] .vm,html[data-theme=dark] .contact-card,html[data-theme=dark] .info,html[data-theme=dark] #cookie,html[data-theme=dark] .modal .box,html[data-theme=dark] .ac{background:#0e2846;border-color:var(--line);box-shadow:0 30px 60px -34px rgba(0,0,0,.8)}
+html[data-theme=dark] #cookie{background:rgba(14,40,70,.96)}
+html[data-theme=dark] .qa.hot,html[data-theme=dark] .sc.hot{background:#12304f}
+html[data-theme=dark] .sc.hot p{color:var(--muted)}
+html[data-theme=dark] .sc.hot .ico{background:#0b2039}
+html[data-theme=dark] .info .ic,html[data-theme=dark] .benefit .ic,html[data-theme=dark] .contact-card .ic{background:#12304f;color:var(--orange-3)}
+html[data-theme=dark] .fld input,html[data-theme=dark] .fld select,html[data-theme=dark] .fld textarea{background:#0b2039;color:var(--ink)}
+html[data-theme=dark] .fld input:focus,html[data-theme=dark] .fld select:focus,html[data-theme=dark] .fld textarea:focus{background:#0e2846}
+html[data-theme=dark] .fld.err input,html[data-theme=dark] .fld.err select,html[data-theme=dark] .fld.err textarea{background:#2a1620;border-color:#ff8a73}
+html[data-theme=dark] .fld .msg{color:#ff9d8a}
+html[data-theme=dark] .form-alert{background:#2a1620;border-color:#6d2f2a;color:#ffb4a5}
+html[data-theme=dark] .drop:hover,html[data-theme=dark] .drop.over{background:#0e2846}
+html[data-theme=dark] .seg input:checked+label{background:#12304f;color:var(--ink)}
+html[data-theme=dark] footer a.lock-link:hover{background:#12304f}
+html[data-theme=dark] .foot .l .btn-line{background:rgba(11,32,57,.7)}
+html[data-theme=dark] .btn-primary,html[data-theme=dark] .btn-ink{background:linear-gradient(135deg,var(--orange-2),var(--orange-1));color:#08182b;box-shadow:0 14px 28px -14px rgba(240,147,43,.6)}
+html[data-theme=dark] .btn-primary:hover,html[data-theme=dark] .btn-ink:hover{background:linear-gradient(135deg,var(--orange-3),var(--orange-2));color:#08182b}
+html[data-theme=dark] .btn-line{background:rgba(234,242,252,.06);color:var(--ink);border-color:var(--line-2)}
+html[data-theme=dark] .btn-line:hover,html[data-theme=dark] .ctrl .arrow:hover,html[data-theme=dark] .social:hover,html[data-theme=dark] .feat:hover .ic,html[data-theme=dark] .qa:hover .arr{background:var(--orange-2);border-color:var(--orange-2);color:#08182b}
+html[data-theme=dark] .ctrl .arrow{background:rgba(234,242,252,.08)}
+html[data-theme=dark] .phone .scr{background:linear-gradient(180deg,#0e2846,#0a1d35)}
+html[data-theme=dark] .phone,html[data-theme=dark] .phone .notch{background:#030b16}
+html[data-theme=dark] .bg-white{background-color:#14355a}
+html[data-theme=dark] .bg-paper-2{background-color:var(--paper-2)}
+html[data-theme=dark] .bg-peach,html[data-theme=dark] .bg-peach\/60{background-color:#12304f}
+html[data-theme=dark] .text-ink{color:var(--ink)}
+html[data-theme=dark] .text-foco-dd{color:var(--foco-dd)}
+html[data-theme=dark] .border-ink{border-color:var(--line-2)}
+html[data-theme=dark] .wm{-webkit-text-stroke-color:rgba(234,242,252,.12)}
+html[data-theme=dark] ::selection{background:var(--orange-2);color:#08182b}
+@media(prefers-reduced-motion:reduce){#theme,#theme svg{transition:none}html.theme-fade,html.theme-fade *{transition:none!important}}
+html[data-theme=dark] .foot .l p{text-shadow:0 1px 14px rgba(8,24,43,.85)}
+@media(max-width:900px){html[data-theme=dark] .foot .l p{color:#08182b;text-shadow:none;font-weight:600}}
+@media(max-width:900px){html[data-theme=dark] .foot .l p{color:var(--ink);font-weight:500;background:rgba(8,24,43,.78);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:12px 16px;border-radius:18px}}

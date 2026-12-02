@@ -140,3 +140,6 @@ body.is-inner #hdr .bar{background:rgba(255,255,255,.86)}
 .info{background:#fff;border:1px solid rgba(224,121,26,.4)}
 .page-hero{background:#fff}
 .page-hero::after{border-color:rgba(18,87,158,.14);box-shadow:0 0 0 70px rgba(231,242,253,.6)}
+
+/* v8 — escuro: anel do hero interno mais discreto */
+html[data-theme=dark] .page-hero::after{border-color:rgba(245,169,74,.25);box-shadow:0 0 0 70px rgba(234,242,252,.05)}
