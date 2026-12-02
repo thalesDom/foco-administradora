@@ -143,3 +143,9 @@ body.is-inner #hdr .bar{background:rgba(255,255,255,.86)}
 
 /* v8 — escuro: anel do hero interno mais discreto */
 html[data-theme=dark] .page-hero::after{border-color:rgba(245,169,74,.25);box-shadow:0 0 0 70px rgba(234,242,252,.05)}
+
+/* v8 — escuro: textos com cor fixa */
+html[data-theme=dark] .prose p,html[data-theme=dark] .prose li,html[data-theme=dark] .info p{color:rgba(234,242,252,.82)}
+html[data-theme=dark] .info b,html[data-theme=dark] .prose h3,html[data-theme=dark] .prose b,html[data-theme=dark] .prose strong{color:var(--ink)}
+html[data-theme=dark] .fld input:focus~label.lb,html[data-theme=dark] .fld input:not(:placeholder-shown)~label.lb,html[data-theme=dark] .fld textarea:focus~label.lb,html[data-theme=dark] .fld textarea:not(:placeholder-shown)~label.lb,html[data-theme=dark] .fld select~label.lb,html[data-theme=dark] .proto button{color:var(--foco-dd)}
+html[data-theme=dark] .crumbs a:hover,html[data-theme=dark] footer a.fl:hover{color:var(--orange-3)}

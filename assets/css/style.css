@@ -489,3 +489,5 @@ html[data-theme=dark] ::selection{background:var(--orange-2);color:#08182b}
 html[data-theme=dark] .foot .l p{text-shadow:0 1px 14px rgba(8,24,43,.85)}
 @media(max-width:900px){html[data-theme=dark] .foot .l p{color:#08182b;text-shadow:none;font-weight:600}}
 @media(max-width:900px){html[data-theme=dark] .foot .l p{color:var(--ink);font-weight:500;background:rgba(8,24,43,.78);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:12px 16px;border-radius:18px}}
+html[data-theme=dark] .sc.hot p,html[data-theme=dark] .qa.hot p{color:rgba(234,242,252,.8)}
+html[data-theme=dark] .qa .n,html[data-theme=dark] .row-cov .k,html[data-theme=dark] .eyebrow{color:var(--foco-dd)}

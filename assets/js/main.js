@@ -184,7 +184,7 @@
   const logos = () => document.querySelectorAll('img[src$="logo-dark.png"],img[src$="logo-night.png"]');
   function apply(dark) {
     if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
-    logos().forEach(i => { i.src = dark ? '/assets/img/logo-night.png' : '/assets/img/logo-dark.png'; });
+    logos().forEach(i => { i.setAttribute('src', i.getAttribute('src').replace(/logo-(dark|night)\.png/, dark ? 'logo-night.png' : 'logo-dark.png')); });
     btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
     btn.setAttribute('aria-label', dark ? 'Ativar modo claro' : 'Ativar modo escuro');
     btn.title = dark ? 'Modo claro' : 'Modo escuro';
